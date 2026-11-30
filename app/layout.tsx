@@ -1,13 +1,14 @@
 import type { Metadata } from 'next';
-import { Inter } from 'next/font/google';
+import localFont from 'next/font/local';
 import './globals.css';
 import NavBar from './_components/Navbar';
 import { Analytics } from '@vercel/analytics/next';
 
-const inter = Inter({
-  subsets: ['latin'],
+const inter = localFont({
+  src: './fonts/Inter-Variable.ttf',
   variable: '--font-inter',
-  weight: ['400', '500', '600', '700'],
+  weight: '100 900',
+  display: 'swap',
 });
 
 export const metadata: Metadata = {
