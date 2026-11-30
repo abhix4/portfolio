@@ -17,6 +17,14 @@ export default function CareerCard() {
           <h2 className="text-xl tracking-tighter font-medium mt-4 text-[#898988]">
             previously at
             <span> </span>
+                        <a
+              className="text-xl text-[#0199FF] hover:underline font-medium"
+              target="_blank"
+              href="https://gumroad.com"
+            >
+              gumroad 
+            </a> (contract), 
+            {" "}
             <a
               className="text-xl text-[#0199FF] hover:underline font-medium"
               target="_blank"
@@ -25,7 +33,7 @@ export default function CareerCard() {
               buildrappo 
             </a>
             .
-            <br />
+            {/* <br />
              after that, i started exploring{' '}
             <a
               href="/opensource"
@@ -42,7 +50,7 @@ export default function CareerCard() {
               antiwork
             </a>
             , eventually started working as a software engineer
-            contract/freelance based there.
+            contract/freelance based there. */}
           </h2>
         </div>
       </div>

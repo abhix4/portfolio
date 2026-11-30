@@ -25,7 +25,7 @@ export default function Hero() {
       <div>
         <CareerCard />
 
-        <div className="flex flex-wrap justify-start items-center gap-2 mb-6 "></div>
+        <div className="flex flex-wrap justify-start items-center gap-2 "></div>
       </div>
 
       <h2 className="text-xl font-medium tracking-tighter  text-[#898988]">
