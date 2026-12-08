@@ -505,6 +505,14 @@ export const images = [
 
 export const projects = [
   {
+    title: 'Mimo',
+    link: 'https://ideavault.abhii.space',
+    url: '/assets/p.png',
+    desc: 'A private journal with AI-powered reflection.',
+    git: 'https://github.com/abhix4/wishper',
+    tech: 'React • Vite • TailwindCSS • Hono • Cloudflare • Supabase',
+  },
+  {
     title: 'bondify',
     link: 'https://bondify.art/',
     url: '/assets/p.png',

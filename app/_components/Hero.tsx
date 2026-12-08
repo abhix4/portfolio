@@ -31,7 +31,7 @@ export default function Hero() {
       <h2 className="text-xl font-medium tracking-tighter  text-[#898988]">
         cv{' '}
         <a
-          href="/abhishek_sept26.pdf"
+          href="/abhishek_cv.pdf"
           target="_blank"
           rel="noopener noreferrer"
           className="text-[#0199FF] hover:underline"
