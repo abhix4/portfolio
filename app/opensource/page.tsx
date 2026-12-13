@@ -5,12 +5,14 @@ import { contributions } from '@/constants';
 import Footer from '../_components/Footer';
 
 export const metadata: Metadata = {
-  title: 'Abhishek',
-  description: 'My open-source contributions and journey.',
+  title: 'Open Source · Abhishek Singh',
+  description:
+    'Open-source contributions by Abhishek Singh across Antiwork, Cal.com, Zero, Morphik, and other projects.',
   openGraph: {
-    title: 'Abhishek',
-    description: 'Explore my open-source journey and contributions.',
-    url: 'https://i.abhiifour.xyz/career',
+    title: 'Open Source · Abhishek Singh',
+    description:
+      'Open-source contributions by Abhishek Singh across Antiwork, Cal.com, Zero, Morphik, and other projects.',
+    url: 'https://i.abhiifour.xyz/opensource',
     siteName: "Abhishek's Portfolio",
     images: [
       {
@@ -23,21 +25,24 @@ export const metadata: Metadata = {
     type: 'website',
   },
   twitter: {
+    title: 'Open Source · Abhishek Singh',
+    description:
+      'Open-source contributions by Abhishek Singh across Antiwork, Cal.com, Zero, Morphik, and other projects.',
     card: 'summary_large_image',
     images: ['/ossv1.png'],
   },
 };
 
-export default function CareersPage() {
+export default function OpenSourcePage() {
   return (
     <div>
-      <h2 className="text-xl tracking-tighter font-medium text-[#898988] lowercase">
-        A lot of whatever I know today comes from contributing to open source. I've
-        contributed to <span> </span>
+      <p className="text-body text-copy">
+        a lot of what i know comes from reading and working in other people’s
+        codebases. i’ve contributed to{' '}
         <a
           href="https://github.com/antiwork"
           target="_blank"
-          className="text-xl text-[#0199FF] hover:underline font-medium"
+          className="text-link hover:underline font-medium"
         >
           antiwork
         </a>
@@ -45,7 +50,7 @@ export default function CareersPage() {
         <a
           href="https://github.com/calcom"
           target="_blank"
-          className="text-xl text-[#0199FF] hover:underline font-medium"
+          className="text-link hover:underline font-medium"
         >
           cal.com
         </a>
@@ -53,28 +58,26 @@ export default function CareersPage() {
         <a
           href="https://github.com/Mail-0/Zero"
           target="_blank"
-          className="text-xl text-[#0199FF] hover:underline font-medium"
+          className="text-link hover:underline font-medium"
         >
-          mail-0
+          zero
         </a>
         ,{' '}
         <a
           href="https://github.com/morphik-org/morphik-core"
           target="_blank"
-          className="text-xl text-[#0199FF] hover:underline font-medium"
+          className="text-link hover:underline font-medium"
         >
           morphik
         </a>
-        , and more, working on everything from ui fixes and responsiveness
-        improvements to new features and code refactors.
-      </h2>
+        , and a few other projects.
+      </p>
 
-      <h2 className="text-xl tracking-tighter  font-medium text-[#898988] mt-6 lowercase">
-        So far, I've shipped 100+ contributions across different projects and
-        communities.
-      </h2>
-      <h2 className="text-xl tracking-tighter  text-[#898988] font-medium mt-6">
-        i've listed all my opensource contribution below<span></span>
+      <h2 className="text-xl tracking-body text-foreground font-semibold mt-6">
+        contributions{' '}
+        <span className="font-normal text-subtle">
+          ({contributions.length})
+        </span>
       </h2>
       <ul className="relative list-disc pl-4 list flex flex-col space-y-2 mt-[30px]">
         {contributions.map((contribution, index) => (

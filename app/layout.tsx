@@ -38,7 +38,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${inter.className} `}>
+    <html lang="en" className={`${inter.className} ${inter.variable}`}>
       <body className="mx-auto w-full max-w-[500px] bg-[#FEFFFF] pb-40 antialiased sm:px-6">
         <NavBar />
         {children}

@@ -8,17 +8,18 @@ export default function ProjectCard({
   desc: string;
 }) {
   return (
-    <div className="text-xl font-medium">
-      <h2 className=" text-xl tracking-tighter  text-[#898988] font-medium">
+    <div>
+      <p className="text-body text-copy">
         <a
           href={link}
           target="_blank"
-          className="text-xl text-[#0199FF] font-medium hover:underline lowercase"
+          rel="noopener noreferrer"
+          className="text-link font-medium hover:underline lowercase"
         >
           {title}{' '}
         </a>
         <span className="lowercase">{desc}</span>
-      </h2>
+      </p>
     </div>
   );
 }

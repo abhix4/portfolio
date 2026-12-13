@@ -4,9 +4,13 @@ import Footer from '../_components/Footer';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Abhishek',
-  description: 'Collection of all Projects🚀✨',
+  title: 'Projects · Abhishek Singh',
+  description:
+    'Web products and side projects by Abhishek Singh, including Mimo, Bondify, and Stroke.',
   openGraph: {
+    title: 'Projects · Abhishek Singh',
+    description:
+      'A journal, a drawing tool, a biodata editor, and other projects by Abhishek Singh.',
     siteName: 'Abhishek',
     images: [
       {
@@ -18,6 +22,9 @@ export const metadata: Metadata = {
     ],
   },
   twitter: {
+    title: 'Projects · Abhishek Singh',
+    description:
+      'A journal, a drawing tool, a biodata editor, and other projects by Abhishek Singh.',
     card: 'summary_large_image',
     images: ['https://i.abhii.space/ossv1.png?v=2'],
   },
@@ -25,19 +32,24 @@ export const metadata: Metadata = {
 
 export default function ProjectsPage() {
   return (
-    <div>
-      <h2 className="text-xl tracking-tighter  font-medium text-[#898988]">
-        below is a list of all the projects i've built meanwhile learning.
-      </h2>
+    <main>
+      <p className="text-body text-copy">
+        some projects i’ve built on my own — a mix of ideas i wanted to try and
+        things i wanted to learn.
+      </p>
 
-      <div>
-        <div className="flex flex-col gap-3 mt-[30px] font-mono ">
-          {projects.map((x: any, i: number) => (
-            <ProjectCard key={i} link={x.link} title={x.title} desc={x.desc} />
-          ))}
-        </div>
-      </div>
+      <ul className="mt-[30px] flex flex-col gap-3">
+        {projects.map((project) => (
+          <li key={project.title}>
+            <ProjectCard
+              link={project.link}
+              title={project.title}
+              desc={project.desc}
+            />
+          </li>
+        ))}
+      </ul>
       <Footer />
-    </div>
+    </main>
   );
 }

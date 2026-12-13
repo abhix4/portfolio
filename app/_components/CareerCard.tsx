@@ -3,55 +3,37 @@ export default function CareerCard() {
     <div className="">
       <div className="flex sm:flex-col gap-3 sm:gap-2 sm:items-start items-center">
         <div>
-          <h2 className="text-xl tracking-tighter font-medium text-[#898988]">engineering at {" "}
-
+          <p className="text-body text-copy">
+            engineering at{' '}
             <a
-              className="text-xl text-[#0199FF] hover:underline font-medium"
+              className="text-link hover:underline font-medium"
               target="_blank"
               href="https://omli.in/"
             >
-              Omli kids
+              omli kids
             </a>
             .
-          </h2>
-          <h2 className="text-xl tracking-tighter font-medium mt-4 text-[#898988]">
+          </p>
+          <p className="text-body mt-4 text-copy">
             previously at
             <span> </span>
-                        <a
-              className="text-xl text-[#0199FF] hover:underline font-medium"
+            <a
+              className="text-link hover:underline font-medium"
               target="_blank"
               href="https://gumroad.com"
             >
-              gumroad 
-            </a> (contract), 
-            {" "}
+              gumroad
+            </a>{' '}
+            (contract),{' '}
             <a
-              className="text-xl text-[#0199FF] hover:underline font-medium"
+              className="text-link hover:underline font-medium"
               target="_blank"
               href="https://buildrappo.com"
             >
-              buildrappo 
+              buildrappo
             </a>
             .
-            {/* <br />
-             after that, i started exploring{' '}
-            <a
-              href="/opensource"
-              className="text-xl text-[#0199FF] hover:underline font-medium"
-            >
-              opensource
-            </a>{' '}
-            where i found out about{' '}
-            <a
-              href="https://github.com/antiwork"
-              target="_blank"
-              className="text-xl text-[#0199FF] hover:underline font-medium"
-            >
-              antiwork
-            </a>
-            , eventually started working as a software engineer
-            contract/freelance based there. */}
-          </h2>
+          </p>
         </div>
       </div>
     </div>

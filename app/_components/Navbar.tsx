@@ -10,10 +10,10 @@ export default function NavBar() {
       heading = `hi i'm abhishek.`;
       break;
     case '/opensource':
-      heading = `opensource contributions list`;
+      heading = 'open source.';
       break;
     case '/projects':
-      heading = `stuffs i built`;
+      heading = 'things i’ve built.';
       break;
     case '/resume':
       heading = 'resume.';
@@ -37,7 +37,7 @@ export default function NavBar() {
             <Link
               href={href}
               aria-current={pathName === href ? 'page' : undefined}
-              className="text-xl tracking-tighter font-medium text-[#0199FF] underline"
+              className="text-xl tracking-body font-medium text-link underline"
             >
               {label}
             </Link>

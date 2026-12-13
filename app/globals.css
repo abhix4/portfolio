@@ -4,11 +4,14 @@
 
 .list li::marker {
   font-size: 20px;
-  color: #898988;
+  color: var(--color-subtle);
 }
 
 @layer base {
   :root {
+    --color-copy: #666666;
+    --color-link: #0072c6;
+    --color-subtle: #737373;
     --background: 0 0% 100%;
     --foreground: 0 0% 3.9%;
     --card: 0 0% 100%;

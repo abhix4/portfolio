@@ -10,6 +10,9 @@ export default {
   theme: {
     extend: {
       colors: {
+        copy: 'var(--color-copy)',
+        link: 'var(--color-link)',
+        subtle: 'var(--color-subtle)',
         'my-gray': '#666666',
         'bg-color-black': '#000',
         'bg-color-gray': '#111',
@@ -55,8 +58,16 @@ export default {
         },
       },
       fontFamily: {
-        sans: ['var(--font-inter)'],
-        mono: ['var(--font-mono)'],
+        sans: ['var(--font-inter)', 'sans-serif'],
+      },
+      fontSize: {
+        body: [
+          '1.25rem',
+          { lineHeight: '1.5', letterSpacing: '-0.015em', fontWeight: '400' },
+        ],
+      },
+      letterSpacing: {
+        body: '-0.015em',
       },
       screens: {
         lg: '1024px',

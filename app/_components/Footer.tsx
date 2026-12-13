@@ -1,12 +1,12 @@
 export default function Footer() {
   return (
     <div className="flex flex-col justify-center items-start sm:gap-4 mt-12">
-      <p className="text-xl tracking-tighter  text-[#898988] font-medium">
+      <p className="text-body text-copy">
         ping me at abhiifour@gmail.com,<span> </span>
         <a
           href="https://x.com/abhiix4"
           target="_blank"
-          className="text-xl hover:underline text-[#0199FF]  font-medium"
+          className="hover:underline text-link font-medium"
         >
           twitter
         </a>
@@ -14,7 +14,7 @@ export default function Footer() {
         <a
           href="https://github.com/abhix4"
           target="_blank"
-          className=" text-xl text-[#0199FF]  hover:underline  font-medium"
+          className="text-link hover:underline font-medium"
         >
           github
         </a>
