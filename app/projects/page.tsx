@@ -33,16 +33,7 @@ export default function ProjectsPage() {
       <div>
         <div className="flex flex-col gap-3 mt-[30px] font-mono ">
           {projects.map((x: any, i: number) => (
-            <ProjectCard
-              key={i}
-              git={x.git}
-              link={x.link}
-              title={x.title}
-              url={x.url}
-              desc={x.desc}
-              tech={x.tech}
-              index={i}
-            />
+            <ProjectCard key={i} link={x.link} title={x.title} desc={x.desc} />
           ))}
         </div>
       </div>

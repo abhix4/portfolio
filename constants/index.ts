@@ -468,46 +468,10 @@ export const contributions = [
   },
 ];
 
-export const images = [
-  {
-    url: '/antiwork.png',
-    link: 'https://github.com/antiwork',
-  },
-  {
-    url: '/cal.png',
-    link: 'https://github.com/calcom',
-  },
-  {
-    url: '/zero.png',
-    link: 'https://github.com/Mail-0/Zero',
-  },
-  {
-    url: '/morphik.png',
-    link: 'https://github.com/morphik-org/morphik-core',
-  },
-  {
-    url: '/cap.png',
-    link: 'https://github.com/CapSoftware/Cap',
-  },
-  {
-    url: '/formsbrick.png',
-    link: 'https://github.com/formbricks/formbricks',
-  },
-  {
-    url: '/openstatus.png',
-    link: 'https://github.com/openstatusHQ/openstatus',
-  },
-  {
-    url: '/keyshade.png',
-    link: 'https://github.com/keyshade-xyz/keyshade',
-  },
-];
-
 export const projects = [
   {
     title: 'Mimo',
     link: 'https://ideavault.abhii.space',
-    url: '/assets/p.png',
     desc: 'A private journal with AI-powered reflection.',
     git: 'https://github.com/abhix4/wishper',
     tech: 'React • Vite • TailwindCSS • Hono • Cloudflare • Supabase',
@@ -515,7 +479,6 @@ export const projects = [
   {
     title: 'bondify',
     link: 'https://bondify.art/',
-    url: '/assets/p.png',
     desc: 'free marriage biodata tool',
     git: 'https://github.com/Abhiifour/VoteIt',
     tech: 'ReactJs • TailwindCSS • Firebase • Javascript ',
@@ -523,7 +486,6 @@ export const projects = [
   {
     title: 'stroke',
     link: 'https://stroke.abhii.space',
-    url: '/assets/p.png',
     desc: 'Create Hand-drawn SVG animations for logos, signatures, and illustrations.',
     git: 'https://github.com/Abhiifour/stroke',
     tech: 'ReactJs • TailwindCSS • Firebase • Javascript ',
@@ -531,7 +493,6 @@ export const projects = [
   {
     title: 'Git X 2025',
     link: 'https://ghwrap.vercel.app/',
-    url: '/assets/p.png',
     desc: 'GitHub Wrapped for 2025!',
     git: 'https://github.com/Abhiifour/VoteIt',
     tech: 'ReactJs • TailwindCSS • Firebase • Javascript ',
@@ -539,7 +500,6 @@ export const projects = [
   {
     title: 'Vote it',
     link: 'https://voteit.abhii.space',
-    url: '/assets/p.png',
     desc: 'A dynamic web application enabling users to create and participate in polls seamlessly',
     git: 'https://github.com/Abhiifour/VoteIt',
     tech: 'ReactJs • TailwindCSS • Firebase • Javascript ',
@@ -547,7 +507,6 @@ export const projects = [
   {
     title: 'Idea Vault',
     link: 'https://ideavault.abhii.space',
-    url: '/assets/p1.png',
     desc: 'A simple and intuitive application designed for users to store, organize, and manage their thoughts effectively',
     git: 'https://github.com/Abhiifour/ideaVault',
     tech: 'ReactJs • TailwindCSS • Supabase • Shadcn • Javascript',
@@ -555,7 +514,6 @@ export const projects = [
   {
     title: 'Panchayat',
     link: 'https://panchayat.abhii.space',
-    url: '/assets/p1.png',
     desc: 'A minimal and intuitive chat application',
     git: 'https://github.com/Abhiifour/ideaVault',
     tech: 'ReactJs • TailwindCSS • Supabase • Shadcn • Javascript',
@@ -563,7 +521,6 @@ export const projects = [
   {
     title: 'Wisdom',
     link: 'https://wisdom-nine.vercel.app/',
-    url: '/assets/p2.png',
     desc: 'An open and collaborative platform where users can post questions and receive insights from others',
     git: 'https://github.com/Abhiifour/wisdom',
     tech: 'NextJs • TailwindCSS • Prisma • PostgressSQL • Framer • Typescript • Typescript',
@@ -571,7 +528,6 @@ export const projects = [
   {
     title: 'Better Track',
     link: 'https://trackbetter.abhii.space',
-    url: '/assets/p4.png',
     desc: 'A platform to track and monitor your favourite open source organisation',
     git: 'https://github.com/abhix4/better_track',
     tech: 'NextJs • TailwindCSS • NodeJs • ExpressJs • Prisma • PostgressSQL • Typescript',
@@ -579,7 +535,6 @@ export const projects = [
   {
     title: 'Rebooked',
     link: 'https://book-exchange-chi.vercel.app/',
-    url: '/assets/p2.png',
     desc: 'A web application that enables users to discover, list, and exchange books with other readers.',
     git: 'https://github.com/Abhiifour/wisdom',
     tech: 'NextJs • TailwindCSS • Prisma • PostgressSQL • Framer • Typescript • Typescript',
@@ -588,7 +543,6 @@ export const projects = [
   {
     title: 'Crazy Ones',
     link: 'https://quote-seven-alpha.vercel.app/',
-    url: '/assets/p5.png',
     desc: 'A Minimal Quote Directory',
     git: 'https://github.com/Abhiifour/geeta.ai',
     tech: 'ReactJs • TailwindCSS • Python • Embedchain',
@@ -596,7 +550,6 @@ export const projects = [
   {
     title: 'Helping Paws',
     link: 'https://helpingpaws.vercel.app/',
-    url: '/assets/p3.png',
     desc: 'A pet adoption platform',
     git: 'https://github.com/Abhiifour/social-media',
     tech: 'ReactJs • TailwindCSS • NodeJs • MongoDB • ExpressJs • Cloudinary • Javascript ',
@@ -604,7 +557,6 @@ export const projects = [
   {
     title: 'Bidding Transport',
     link: 'https://github.com/abhiifour/bidding-transport',
-    url: '/assets/p5.png',
     desc: 'A full-stack monorepo transport bidding platform built using Next.js, Tailwind CSS, ShadCN UI, Express, Firebase Admin SDK, Prisma, and PostgreSQL, powered by Bun and orchestrated with TurboRepo and Docker.',
     git: 'https://github.com/Abhiifour/geeta.ai',
     tech: 'ReactJs • TailwindCSS • Python • Embedchain',
@@ -612,7 +564,6 @@ export const projects = [
   {
     title: 'Pinned Tweets',
     link: 'https://pinned.abhiifour.xyz/',
-    url: '/assets/p3.png',
     desc: 'Top tweets pinned here !',
     git: 'https://github.com/Abhiifour/social-media',
     tech: 'ReactJs • TailwindCSS • NodeJs • MongoDB • ExpressJs • Cloudinary • Javascript ',
@@ -620,7 +571,6 @@ export const projects = [
   {
     title: 'Mastery',
     link: 'https://mastery.abhiifour.xyz',
-    url: '/assets/p5.png',
     desc: 'For Seekers',
     git: 'https://github.com/Abhiifour/geeta.ai',
     tech: 'ReactJs • TailwindCSS • Python • Embedchain',

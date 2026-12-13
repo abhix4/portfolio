@@ -1,21 +1,11 @@
-'use client';
-
 export default function ProjectCard({
-  url,
-  git,
   link,
   title,
   desc,
-  tech,
-  index,
 }: {
-  url: string;
-  git: string;
   link: string;
   title: string;
   desc: string;
-  tech: string;
-  index: number;
 }) {
   return (
     <div className="text-xl font-medium">

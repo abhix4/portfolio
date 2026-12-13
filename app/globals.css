@@ -2,58 +2,9 @@
 @tailwind components;
 @tailwind utilities;
 
-@keyframes rotate {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-.rotating-group {
-  animation: rotate 20s linear infinite;
-  transform-origin: center;
-}
-/* globals.css */
-
-/* Base scrollbar */
-.scrollbar::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
-}
-
-/* Track */
-.scrollbar::-webkit-scrollbar-track {
-  background: transparent;
-}
-
-/* Thumb */
-.scrollbar::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.3);
-  border-radius: 9999px;
-  width: 3px;
-}
-.scrollbar::-webkit-scrollbar-thumb:hover {
-  background: rgba(255, 255, 255, 0.5);
-}
-
-/* 🚀 Forcefully remove top/bottom buttons */
-.scrollbar::-webkit-scrollbar-button:start:decrement,
-.scrollbar::-webkit-scrollbar-button:end:increment {
-  display: none !important;
-  width: 0;
-  height: 0;
-}
-
 .list li::marker {
   font-size: 20px;
   color: #898988;
-}
-
-/* Firefox */
-.scrollbar {
-  scrollbar-width: thin;
-  scrollbar-color: rgba(255, 255, 255, 0.4) transparent;
 }
 
 @layer base {
@@ -125,7 +76,6 @@
   }
 }
 
-
 html {
   -webkit-text-size-adjust: 100%;
 }
@@ -134,4 +84,3 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
-

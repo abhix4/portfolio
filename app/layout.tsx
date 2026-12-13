@@ -39,7 +39,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${inter.className} `}>
-      <body className="antialiased bg-[#FEFFFF] pb-40 sm:ml-0 max-w-[500px]  ml-12 sm:px-6">
+      <body className="mx-auto w-full max-w-[500px] bg-[#FEFFFF] pb-40 antialiased sm:px-6">
         <NavBar />
         {children}
         <Analytics />

@@ -1,5 +1,3 @@
-'use client';
-
 export default function Footer() {
   return (
     <div className="flex flex-col justify-center items-start sm:gap-4 mt-12">

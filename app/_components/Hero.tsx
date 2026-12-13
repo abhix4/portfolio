@@ -1,4 +1,4 @@
-'use client';
+import Link from 'next/link';
 
 import CareerCard from './CareerCard';
 
@@ -30,14 +30,9 @@ export default function Hero() {
 
       <h2 className="text-xl font-medium tracking-tighter  text-[#898988]">
         cv{' '}
-        <a
-          href="/abhishek_cv.pdf"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-[#0199FF] hover:underline"
-        >
+        <Link href="/resume" className="text-[#0199FF] hover:underline">
           here
-        </a>
+        </Link>
         .
       </h2>
 
@@ -51,13 +46,9 @@ export default function Hero() {
               <li key={i}>
                 <ProjectCard
                   key={i}
-                  git={x.git}
                   link={x.link}
                   title={x.title}
-                  url={x.url}
                   desc={x.desc}
-                  tech={x.tech}
-                  index={i}
                 />
               </li>
             ))}
